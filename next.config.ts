@@ -5,7 +5,7 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "antiquewhite-cod-101242.hostingersite.com",
+        hostname: "yoursite.com",
         pathname: "/wp-content/**",
       },
     ],
